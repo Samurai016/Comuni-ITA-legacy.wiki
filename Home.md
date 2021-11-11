@@ -1,5 +1,3 @@
-# Benvenuto nella documentazione di comuni-ita!
-
 Tramite questa REST API hai accesso ad una lista di tutti i comuni, le province e le regioni italiane.
 I dati sono ottenuti e aggiornamenti da un sistema di aggiornamento semiautomatico che preleva i dati direttamente dagli [archivi ISTAT](https://www.istat.it/it/archivio/6789) e integra le informazioni mancanti interrogando [Wikidata](https://www.wikidata.org/).  \
 I dati non ottenuti automaticamente dal sistema vengono inoltrati direttamente a me che procedo a verificarli e modificarli manualmente.
